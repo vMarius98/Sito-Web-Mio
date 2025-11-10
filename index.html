@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marius - Ingegnere Informatico & Sviluppatore Software</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700;800&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <style>
+    .animated-title {
+      font-family: 'Orbitron','Manrope',sans-serif;
+      font-size: 2.1rem;
+      letter-spacing: 1.2px;
+      font-weight: 900;
+      color: #22aaff;
+      margin-bottom: 1.1em;
+      margin-left: .1em;
+      filter: drop-shadow(0 0 12px #22aaff99);
+      opacity: 0;
+      transform: translateY(40px) scale(.97);
+      animation: fadeGlowTitle 1.1s cubic-bezier(.19,.84,.44,1.02) forwards;
+      animation-delay: .20s;
+      background: none;
+      display: inline-block;
+      position: relative;
+    }
+    .animated-title::after {
+      content: '';
+      display:block;
+      width:58px;
+      height:5px;
+      margin-top: 7px;
+      border-radius: 9px;
+      background: linear-gradient(90deg, #22aaff 60%, #fff0 100%);
+      opacity:.8;
+      filter: blur(2px) brightness(1.7);
+      animation: glowBar 1.4s cubic-bezier(.35,1.2,.41,.97) forwards;
+    }
+    @keyframes fadeGlowTitle {
+      0% { opacity:0; transform: translateY(42px) scale(.97);}
+      60% {opacity:.96;}
+      100% { opacity:1; transform: none;}
+    }
+    @keyframes glowBar {
+      0% { width:0; opacity:0;}
+      60% { opacity:.5;}
+      100% { width:58px; opacity:1;}
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://my.spline.design/squarechipsfallinginplace-ZwLc9zyfYKudz3r3cGZ9HslY/" class="spline-background" tabindex="-1" aria-hidden="true"></iframe>
+
+  <div class="welcome-overlay" id="welcome-overlay">
+    <div class="welcome-content">
+      <h1 class="welcome-title neon-anim">Benvenuto!</h1>
+      <h2 class="welcome-subtitle">Sono Marius, Ingegnere Informatico & Sviluppatore Software</h2>
+      <p class="welcome-description">
+        Progetto e sviluppo software moderni, performanti e su misura per aziende, startup e professionisti.<br>
+        Scopri il mio approccio, i servizi e i progetti che ho realizzato per far crescere il tuo business con la tecnologia!
+      </p>
+      <button class="cta-button" id="welcome-btn">Scopri il sito</button>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <span class="logo-svg animated-title">Marius.dev</span>
+      <nav>
+        <ul>
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#chi-sono" class="nav-link">Chi Sono</a></li>
+          <li><a href="#tecnologie" class="nav-link">Tecnologie</a></li>
+          <li><a href="#servizi" class="nav-link">Servizi</a></li>
+          <li><a href="#progetti" class="nav-link">Progetti</a></li>
+          <li><a href="#contatti" class="nav-link">Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section animated-section">
+      <div class="animated-title">Home</div>
+      <div class="hero-content glass-blur-card">
+        <h1>Ciao, sono Marius.</h1>
+        <h2>Ingegnere Informatico & Sviluppatore Software</h2>
+        <p>Sviluppo soluzioni digitali innovative, performanti, cross-platform e full-stack per aziende, startup, e professionisti.</p>
+        <ul class="hero-list">
+           <li><b>Team player</b> su progetti complessi: dal concept alla delivery</li>
+           <li><b>Competenze trasversali:</b> cloud, UI animata, API e database scalabili</li>
+           <li><b>Sviluppo rapido e metodico</b> con attenzione all’esperienza utente</li>
+        </ul>
+        <a href="#chi-sono" class="cta-button">Scopri di più</a>
+      </div>
+    </section>
+
+    <!-- ABOUT / CHI SONO -->
+    <section id="chi-sono" class="animated-section section-aria">
+      <div class="chi-grid big-cards glass-blur-card">
+        <div>
+          <div class="animated-title">Profilo professionale</div>
+          <div class="section-content big-glass">
+            <ul>
+              <li>Sviluppo software personalizzato per PMI e grandi aziende</li>
+              <li>Progetto <b>applicazioni web, desktop e mobile</b> con tecnologie moderne</li>
+              <li>Focalizzato su <b>performance, UX, design responsivo</b> ed efficienza</li>
+              <li>Esperienza in <b>team interdisciplinari</b>, gestione di tutto il ciclo di vita del prodotto</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Mission</div>
+          <div class="section-content big-glass">
+            <p><b>Mission:</b> <br>
+              Rendere semplice quello che sembra complesso, usando il codice come strumento creativo di valore!
+            </p>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Skill trasversali</div>
+          <div class="section-content big-glass">
+            <ul>
+              <li><b>Comunicazione efficace, problem solving rapido</b></li>
+              <li>Adattabilità, precisione, passione per l’innovazione</li>
+              <li>Attenzione all’esperienza utente e alle nuove tecnologie</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Esperienza Team</div>
+          <div class="section-content big-glass">
+            <ul>
+              <li>Ho lavorato su progetti in team eterogenei, in ambiti enterprise, start-up e consulenza</li>
+              <li>Gestione e mentoring di giovani sviluppatori</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGIE -->
+    <section id="tecnologie" class="animated-section section-aria">
+      <div class="tech-grid big-cards glass-blur-card">
+        <div>
+          <div class="animated-title">Frontend</div>
+          <div class="tech-card big-glass tilt">
+            <ul>
+              <li>React, Vue, Angular, Svelte, Typescript</li>
+              <li><b>UI animate</b> e design responsive</li>
+              <li>Accessibilità e performance</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Backend</div>
+          <div class="tech-card big-glass tilt">
+            <ul>
+              <li>Node.js (Express/Nest), Java (Spring Boot), Python (Django/Flask)</li>
+              <li>Microservizi, REST API e GraphQL</li>
+              <li>Sicurezza, autenticazione, log monitoring</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Dati & Database</div>
+          <div class="tech-card big-glass tilt">
+            <ul>
+              <li>PostgreSQL, MongoDB, Redis, MySQL, SQL Server</li>
+              <li>Progettazione DB, performance tuning, dati distribuiti</li>
+              <li>Soluzioni NoSQL e memoria-centrico</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Cloud & DevOps</div>
+          <div class="tech-card big-glass tilt">
+            <ul>
+              <li>AWS, Google Cloud, Azure, Docker, Kubernetes</li>
+              <li>CI/CD, Terraform, serverless, automazione deployment</li>
+              <li>Backup, disaster recovery, monitoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIZI -->
+    <section id="servizi" class="animated-section section-aria">
+      <div class="servizi-grid big-cards glass-blur-card">
+        <div>
+          <div class="animated-title">Sviluppo Web</div>
+          <div class="servizio-card big-glass tilt">
+            <ul>
+              <li>PWA, portali aziendali, e-commerce, landing page</li>
+              <li><b>UX raffinata, animazioni interattive</b></li>
+              <li>Ottimizzazione SEO e performance</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Sviluppo Mobile</div>
+          <div class="servizio-card big-glass tilt">
+            <ul>
+              <li>App native (Kotlin, Swift), ibride (Flutter, React Native)</li>
+              <li>Pubblicazione su store, push-notification, geolocalizzazione</li>
+              <li>Design UI/UX dedicato</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Cloud Solutions</div>
+          <div class="servizio-card big-glass tilt">
+            <ul>
+              <li>Architettura serverless, microservizi, lambda e API Gateway</li>
+              <li>Scalabilità, monitoraggio, business continuity</li>
+              <li>Migrazione legacy on-premise verso il cloud</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Consulenza</div>
+          <div class="servizio-card big-glass tilt">
+            <ul>
+              <li>Code review, audit sicurezza, refactoring</li>
+              <li>Upgrade stack tecnologico e legacy recovery</li>
+              <li>Formazione team sviluppo</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Automazione</div>
+          <div class="servizio-card big-glass tilt">
+            <ul>
+              <li>Integrazione API esterne, ERP, CRM, business tools</li>
+              <li>Automazione processi, workflow digitalizzazione</li>
+              <li>Scripting, report, dashboarding</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGETTI -->
+    <section id="progetti" class="animated-section section-aria">
+      <div class="progetti-grid big-cards glass-blur-card">
+        <div>
+          <div class="animated-title">CS-Estrattore</div>
+          <div class="progetto-card big-glass pop-effect">
+            <ul>
+              <li>App randomizer interattiva per estrazioni numeriche, premi, selezione casuale</li>
+              <li>UX animata, report, bulk import, ruote personalizzabili</li>
+              <li>JavaFX, database locale, installer Windows dedicato</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">FlexDev Portfolio</div>
+          <div class="progetto-card big-glass pop-effect">
+            <ul>
+              <li>Portfolio animato a sezioni, stile Apple</li>
+              <li>React, GSAP, animazioni SVG & WebGL</li>
+              <li>Draft JS blog, upload immagini, backend Node</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Word2PDF Tool</div>
+          <div class="progetto-card big-glass pop-effect">
+            <ul>
+              <li>Utility .NET/C# per conversione batch doc/docx in PDF</li>
+              <li>Drag&drop, progress bar, esportazione multipla</li>
+              <li>Distribuzione via installer MSI</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">Cloud Question DB</div>
+          <div class="progetto-card big-glass pop-effect">
+            <ul>
+              <li>Piattaforma web per gestione quiz (oltre 300.000 records)</li>
+              <li>Blazor, Azure SQL, ricerca full-text, upload Excel</li>
+              <li>Gestione permessi, caching intelligente</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contatti" class="animated-section section-aria">
+      <div class="contatti-grid big-cards glass-blur-card">
+        <div>
+          <div class="animated-title">Email</div>
+          <div class="contact-card big-glass">
+            <h3>Sei pronto a creare o evolvere il tuo software?</h3>
+            <p>
+              Scrivimi per consulenza, richiesta preventivo o partnership.<br>
+              Rispondo sempre entro 24h!
+            </p>
+            <a href="mailto:tuo@email.com" class="cta-button wave-btn">Email</a>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">LinkedIn</div>
+          <div class="contact-card big-glass">
+            <a href="#" class="contact-badge">LinkedIn</a>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">GitHub</div>
+          <div class="contact-card big-glass">
+            <a href="#" class="contact-badge">GitHub</a>
+          </div>
+        </div>
+        <div>
+          <div class="animated-title">CV PDF</div>
+          <div class="contact-card big-glass">
+            <a href="#" class="contact-badge">CV PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass-blur-card big-section">
+    <div class="footer-content">
+      <p>&copy; 2025 Marius.dev - Tutti i diritti riservati</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
